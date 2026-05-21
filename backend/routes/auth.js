@@ -108,6 +108,18 @@ router.post('/register', authLimiter, async (req, res) => {
       const field = Object.keys(err.keyValue)[0];
       return res.status(409).json({ message: `${field} is already taken` });
     }
+    if (err.name === 'ValidationError') {
+      const validationMessage = err.errors
+        ? Object.values(err.errors)
+            .map((validationError) => validationError.message)
+            .filter(Boolean)
+            .join(', ')
+        : err.message;
+
+      return res.status(400).json({
+        message: validationMessage || 'Invalid registration data',
+      });
+    }
     res.status(500).json({ message: 'Server error, please try again' });
   }
 });
