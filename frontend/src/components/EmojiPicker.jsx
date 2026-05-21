@@ -91,7 +91,7 @@ export default function EmojiPicker({ sequence = [], onChange, maxLength = 4, di
               <button
                 key={emoji}
                 type="button"
-                className={`emoji-btn ${sequence.includes(emoji) && sequence.filter(e => e === emoji).length >= 1 ? 'emoji-btn--used' : ''}`}
+                className={`emoji-btn ${sequence.includes(emoji) ? 'emoji-btn--used' : ''}`}
                 onClick={() => handleEmojiClick(emoji)}
                 disabled={disabled || sequence.length >= maxLength}
                 title={emoji}
