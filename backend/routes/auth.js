@@ -79,7 +79,9 @@ router.post('/register', authLimiter, async (req, res) => {
     const sequenceString = JSON.stringify(emojiSequence);
 
     const displayNameSafe = typeof displayName === 'string' ? displayName.trim() : usernameRaw;
-    const avatarColorSafe = typeof avatarColor === 'string' ? avatarColor.trim() : '#6c63ff';
+    const avatarColorTrimmed = typeof avatarColor === 'string' ? avatarColor.trim() : '';
+    const isValidHex = /^#([0-9A-Fa-f]{3}|[0-9A-Fa-f]{6})$/.test(avatarColorTrimmed);
+    const avatarColorSafe = isValidHex ? avatarColorTrimmed : '#6c63ff';
 
     const user = await User.create({
       username: usernameRaw,
