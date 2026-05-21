@@ -1,0 +1,15 @@
+{
+  "name": "creative-authentication-system",
+  "version": "1.0.0",
+  "description": "Creative Authentication System using MERN Stack with Emoji Pattern Login",
+  "private": true,
+  "scripts": {
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm run dev",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"npm run start:backend\" \"npm run start:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

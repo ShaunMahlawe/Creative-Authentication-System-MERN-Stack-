@@ -1,0 +1,182 @@
+.dashboard {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+/* Hero */
+.dashboard__hero {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  background: var(--mantle);
+  border: 1px solid var(--surface0);
+  border-radius: 20px;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.dashboard__avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--crust);
+  flex-shrink: 0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.dashboard__welcome {
+  flex: 1;
+}
+
+.dashboard__greeting {
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin-bottom: 0.3rem;
+}
+
+.dashboard__subtitle {
+  color: var(--subtext0);
+  margin-bottom: 0.75rem;
+}
+
+.dashboard__email,
+.dashboard__username,
+.dashboard__joined {
+  color: var(--subtext1);
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
+}
+
+/* Stats */
+.dashboard__stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.stat-card {
+  background: var(--mantle);
+  border: 1px solid var(--surface0);
+  border-radius: 14px;
+  padding: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.stat-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.stat-card__icon {
+  font-size: 2rem;
+}
+
+.stat-card__value {
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: var(--text);
+}
+
+.stat-card__label {
+  font-size: 0.8rem;
+  color: var(--subtext0);
+}
+
+/* Section titles */
+.dashboard__section-title {
+  font-size: 1.1rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  color: var(--lavender);
+}
+
+/* Tips */
+.dashboard__tips {
+  background: var(--mantle);
+  border: 1px solid var(--surface0);
+  border-radius: 20px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 0.75rem;
+}
+
+.tip-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  background: var(--surface0);
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.tip-card__icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.tip-card__text {
+  font-size: 0.9rem;
+  color: var(--subtext1);
+  line-height: 1.5;
+}
+
+/* About */
+.dashboard__about {
+  background: var(--mantle);
+  border: 1px solid var(--surface0);
+  border-radius: 20px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.about-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.about-content p {
+  color: var(--subtext1);
+  line-height: 1.7;
+}
+
+.about-content strong {
+  color: var(--text);
+}
+
+/* Actions */
+.dashboard__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  padding-bottom: 2rem;
+}
+
+@media (max-width: 600px) {
+  .dashboard__hero {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .dashboard__avatar {
+    width: 64px;
+    height: 64px;
+    font-size: 1.4rem;
+  }
+}
