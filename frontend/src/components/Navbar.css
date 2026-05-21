@@ -1,0 +1,62 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.5rem;
+  height: 64px;
+  background: var(--mantle);
+  border-bottom: 1px solid var(--surface0);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar__brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+}
+
+.navbar__logo {
+  font-size: 1.5rem;
+}
+
+.navbar__name {
+  font-size: 1.25rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--mauve), var(--blue));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.navbar__greeting {
+  color: var(--subtext1);
+  font-size: 0.9rem;
+}
+
+.navbar__greeting strong {
+  color: var(--text);
+}
+
+.navbar__logout {
+  padding: 0.4rem 1rem;
+  font-size: 0.9rem;
+}
+
+.navbar__cta {
+  padding: 0.4rem 1rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 480px) {
+  .navbar__greeting { display: none; }
+  .navbar__name { display: none; }
+}
