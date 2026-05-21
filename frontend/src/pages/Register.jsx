@@ -23,11 +23,12 @@ export default function Register() {
 
   const handleNext = (e) => {
     e.preventDefault()
-    if (!username.trim() || !email.trim()) {
+    const usernameTrimmed = username.trim()
+    if (!usernameTrimmed || !email.trim()) {
       toast.error('Please fill in all required fields')
       return
     }
-    if (username.length < 3) {
+    if (usernameTrimmed.length < 3) {
       toast.error('Username must be at least 3 characters')
       return
     }
@@ -35,6 +36,7 @@ export default function Register() {
       toast.error('Please enter a valid email address')
       return
     }
+    setUsername(usernameTrimmed)
     setStep(2)
   }
 
