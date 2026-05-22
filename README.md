@@ -198,3 +198,7 @@ Login responses use a generic error message for both wrong username and wrong em
 | Auth | JWT (jsonwebtoken), bcryptjs |
 | HTTP Client | Axios |
 
+---
+## 📹 Demontration walkthrough video link
+
+https://drive.google.com/drive/u/0/home
