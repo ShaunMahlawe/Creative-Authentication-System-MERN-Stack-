@@ -37,6 +37,16 @@
   gap: 0.75rem;
 }
 
+.navbar__actions .btn {
+  width: auto;
+  min-height: 38px;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  line-height: 1;
+  border-radius: 10px;
+  white-space: nowrap;
+}
+
 .navbar__greeting {
   color: var(--subtext1);
   font-size: 0.9rem;
@@ -47,16 +57,20 @@
 }
 
 .navbar__logout {
-  padding: 0.4rem 1rem;
-  font-size: 0.9rem;
+  min-width: 92px;
 }
 
 .navbar__cta {
-  padding: 0.4rem 1rem;
-  font-size: 0.9rem;
+  min-width: 110px;
 }
 
 @media (max-width: 480px) {
   .navbar__greeting { display: none; }
   .navbar__name { display: none; }
+
+  .navbar__actions .btn {
+    min-height: 36px;
+    padding: 0.45rem 0.85rem;
+    font-size: 0.85rem;
+  }
 }
