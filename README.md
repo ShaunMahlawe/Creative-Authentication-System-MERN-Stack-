@@ -201,4 +201,4 @@ Login responses use a generic error message for both wrong username and wrong em
 ---
 ## 📹 Demontration walkthrough video link
 
-https://drive.google.com/drive/u/0/home
+https://drive.google.com/file/d/1rpqL7w7Zj66b26EwbJxacl845Nuogpyr/view?usp=sharing
