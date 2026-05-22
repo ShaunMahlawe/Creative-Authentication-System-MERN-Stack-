@@ -138,6 +138,7 @@
   background: transparent;
   border: 1.5px solid var(--surface1);
   color: var(--text);
+  width: 100%;
 }
 
 .btn--ghost:hover {
